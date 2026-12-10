@@ -47,7 +47,7 @@ GitHub: ................. @oguguca
 Sou desenvolvedor Full Stack, gosto de tirar ideias do papel e transformar em produtos de verdade do front-end ao back-end, passando por banco de dados, automações e deploy. Uno o desenvolvimento de aplicações a uma base sólida de infraestrutura, para entregar sistemas rápidos, seguros e fáceis de manter.
 
 - 🎓 Graduado em **Análise e Desenvolvimento de Sistemas** pela **UNIP**
-- 🏗️ Pós-graduado em **Arquitetura e Infraestrutura de TI** pela 
+- 🏗️ Pós-graduado em **Arquitetura e Infraestrutura de TI** pela **FaSouza**
 - ⚙️ Automatizando tarefas e integrando sistemas para economizar tempo
 - 💻 Sempre construindo novos projetos e quebrando a cabeça com eles
 - 🔐 Estudando **Cyber Security** para construir aplicações mais seguras
@@ -81,10 +81,8 @@ Sou desenvolvedor Full Stack, gosto de tirar ideias do papel e transformar em pr
 
 <div align="center">
 
-<img height="165" src="./profile/stats.svg" />
-<img height="165" src="./profile/top-langs.svg" />
-
-<img src="https://streak-stats.demolab.com?user=oguguca&theme=tokyonight&hide_border=true&locale=pt_BR" />
+<img height="170" src="https://streak-stats.demolab.com?user=oguguca&theme=tokyonight&hide_border=true&locale=pt_BR" />
+<img height="170" src="./profile/top-langs.svg" />
 
 </div>
 
