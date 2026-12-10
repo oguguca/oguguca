@@ -81,8 +81,8 @@ Sou desenvolvedor Full Stack, gosto de tirar ideias do papel e transformar em pr
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=oguguca&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oguguca&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
+<img height="165" src="./profile/stats.svg" />
+<img height="165" src="./profile/top-langs.svg" />
 
 <img src="https://streak-stats.demolab.com?user=oguguca&theme=tokyonight&hide_border=true&locale=pt_BR" />
 
